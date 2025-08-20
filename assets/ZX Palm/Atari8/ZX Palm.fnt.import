@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://d3xff6dljt13q"
+path="res://.godot/imported/ZX Palm.fnt-e30d398c5c0f785a63895e6abb976f38.fontdata"
+
+[deps]
+
+source_file="res://assets/ZX Palm/Atari8/ZX Palm.fnt"
+dest_files=["res://.godot/imported/ZX Palm.fnt-e30d398c5c0f785a63895e6abb976f38.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2
